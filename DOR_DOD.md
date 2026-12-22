@@ -5,11 +5,11 @@ student can search by author name,
 then system display books.
 
 DOD:user story is clear
-requirements are clear 
-acceptance criteria are available
-search functionality
-search functionality is 
-task functionality work
-search by author name
-matching result are display
-no critical bug is remain
+requirements are clear. 
+
+Acceptance criteria are available:
+
+AC-01:Search functionality is already done. 
+AC-02:Search by author task functionality work.
+AC-03:Matching result are display.
+AC-04:No critical bug is remain.
